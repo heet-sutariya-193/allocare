@@ -12,6 +12,7 @@
   cursor: pointer;
   transition: all var(--transition-base);
   position: relative;
+  flex-shrink: 0;
 }
 .need-card.border-critical { border-left-color: var(--red); box-shadow: -2px 0 8px rgba(224,36,36,0.2); }
 .need-card.border-high { border-left-color: var(--orange); }
